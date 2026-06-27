@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: fintrack_market_intel_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: fintrack_market_intel
+      POSTGRES_USER: fintrack_market_intel_user
+      POSTGRES_PASSWORD: fintrack_market_intel_password
+    ports:
+      - "5547:5432"
+    volumes:
+      - fintrack_market_intel_postgres_data:/var/lib/postgresql/data
+    networks:
+      - fintrack_market_intel_network
+
+volumes:
+  fintrack_market_intel_postgres_data:
+
+networks:
+  fintrack_market_intel_network:
+    name: fintrack_market_intel_network

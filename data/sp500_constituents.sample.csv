@@ -1,0 +1,4 @@
+symbol,name,sector,industry,exchange,currency,country
+AAPL,Apple Inc.,Information Technology,Technology Hardware,NYSE/NASDAQ,USD,USA
+MSFT,Microsoft Corporation,Information Technology,Software,NYSE/NASDAQ,USD,USA
+NVDA,NVIDIA Corporation,Information Technology,Semiconductors,NYSE/NASDAQ,USD,USA
